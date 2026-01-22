@@ -1,0 +1,60 @@
+{
+    "name": "employeeJson",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "raw_data",
+            "type": "LinkedServiceReference"
+        },
+        "folder": {
+            "name": "Emp_Analytics"
+        },
+        "annotations": [],
+        "type": "Json",
+        "typeProperties": {
+            "location": {
+                "type": "AzureBlobFSLocation",
+                "fileName": "employee.json",
+                "fileSystem": "raw-container"
+            }
+        },
+        "schema": {
+            "type": "object",
+            "properties": {
+                "EMPLOYEE_ID": {
+                    "type": "integer"
+                },
+                "FIRST_NAME": {
+                    "type": "string"
+                },
+                "LAST_NAME": {
+                    "type": "string"
+                },
+                "EMAIL": {
+                    "type": "string"
+                },
+                "PHONE_NUMBER": {
+                    "type": "string"
+                },
+                "HIRE_DATE": {
+                    "type": "string"
+                },
+                "JOB_ID": {
+                    "type": "string"
+                },
+                "SALARY": {
+                    "type": "integer"
+                },
+                "COMMISSION_PCT": {
+                    "type": "integer"
+                },
+                "MANAGER_ID": {
+                    "type": "integer"
+                },
+                "DEPARTMENT_ID": {
+                    "type": "integer"
+                }
+            }
+        }
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}

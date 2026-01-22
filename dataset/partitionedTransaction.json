@@ -1,0 +1,89 @@
+{
+    "name": "partitionedTransaction",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "raw_data",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "DelimitedText",
+        "typeProperties": {
+            "location": {
+                "type": "AzureBlobFSLocation",
+                "fileName": "transactions.csv",
+                "fileSystem": "temp"
+            },
+            "columnDelimiter": ",",
+            "escapeChar": "\\",
+            "firstRowAsHeader": true,
+            "quoteChar": "\""
+        },
+        "schema": [
+            {
+                "name": "Prop_0",
+                "type": "String"
+            },
+            {
+                "name": "trans_id",
+                "type": "String"
+            },
+            {
+                "name": "account_id",
+                "type": "String"
+            },
+            {
+                "name": "type",
+                "type": "String"
+            },
+            {
+                "name": "operation",
+                "type": "String"
+            },
+            {
+                "name": "amount",
+                "type": "String"
+            },
+            {
+                "name": "balance",
+                "type": "String"
+            },
+            {
+                "name": "k_symbol",
+                "type": "String"
+            },
+            {
+                "name": "bank",
+                "type": "String"
+            },
+            {
+                "name": "account",
+                "type": "String"
+            },
+            {
+                "name": "year",
+                "type": "String"
+            },
+            {
+                "name": "month",
+                "type": "String"
+            },
+            {
+                "name": "day",
+                "type": "String"
+            },
+            {
+                "name": "fulldate",
+                "type": "String"
+            },
+            {
+                "name": "fulltime",
+                "type": "String"
+            },
+            {
+                "name": "fulldatewithtime",
+                "type": "String"
+            }
+        ]
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}

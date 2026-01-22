@@ -1,0 +1,42 @@
+{
+    "name": "retaildatatable",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "AzureSqlDatabase1",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "AzureSqlTable",
+        "schema": [
+            {
+                "name": "InvoiceNo",
+                "type": "int",
+                "precision": 10
+            },
+            {
+                "name": "Quantity",
+                "type": "int",
+                "precision": 10
+            },
+            {
+                "name": "UnitPrice",
+                "type": "float",
+                "precision": 15
+            },
+            {
+                "name": "CustomerID",
+                "type": "int",
+                "precision": 10
+            },
+            {
+                "name": "Country",
+                "type": "char"
+            }
+        ],
+        "typeProperties": {
+            "schema": "dbo",
+            "table": "retailData"
+        }
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}

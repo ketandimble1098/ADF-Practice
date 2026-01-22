@@ -1,0 +1,13 @@
+{
+    "name": "HttpServerGithub",
+    "type": "Microsoft.DataFactory/factories/linkedservices",
+    "properties": {
+        "annotations": [],
+        "type": "HttpServer",
+        "typeProperties": {
+            "url": "https://github.com/ketandimble1098/Databricks-Retail-Banking-Project/tree/main",
+            "enableServerCertificateValidation": true,
+            "authenticationType": "Anonymous"
+        }
+    }
+}

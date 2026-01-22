@@ -1,0 +1,34 @@
+{
+    "name": "SCD_type2",
+    "properties": {
+        "activities": [
+            {
+                "name": "SCD 2 Data flow1",
+                "type": "ExecuteDataFlow",
+                "dependsOn": [],
+                "policy": {
+                    "timeout": "0.12:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "userProperties": [],
+                "typeProperties": {
+                    "dataflow": {
+                        "referenceName": "SCD2",
+                        "type": "DataFlowReference"
+                    },
+                    "compute": {
+                        "coreCount": 8,
+                        "computeType": "General"
+                    },
+                    "traceLevel": "Fine"
+                }
+            }
+        ],
+        "annotations": [],
+        "lastPublishTime": "2026-01-15T07:51:18Z"
+    },
+    "type": "Microsoft.DataFactory/factories/pipelines"
+}

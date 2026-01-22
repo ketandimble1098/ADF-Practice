@@ -1,0 +1,35 @@
+{
+    "name": "monthlyscheduleexcluedholiday",
+    "properties": {
+        "annotations": [],
+        "runtimeState": "Stopped",
+        "pipelines": [
+            {
+                "pipelineReference": {
+                    "referenceName": "scheduleOnNday",
+                    "type": "PipelineReference"
+                }
+            }
+        ],
+        "type": "ScheduleTrigger",
+        "typeProperties": {
+            "recurrence": {
+                "frequency": "Month",
+                "interval": 1,
+                "startTime": "2026-01-15T21:45:00",
+                "timeZone": "India Standard Time",
+                "schedule": {
+                    "minutes": [
+                        48
+                    ],
+                    "hours": [
+                        21
+                    ],
+                    "monthDays": [
+                        15
+                    ]
+                }
+            }
+        }
+    }
+}

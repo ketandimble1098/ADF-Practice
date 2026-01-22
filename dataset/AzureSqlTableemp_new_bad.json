@@ -1,0 +1,54 @@
+{
+    "name": "AzureSqlTableemp_new_bad",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "AzureSqlDatabase1",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "AzureSqlTable",
+        "schema": [
+            {
+                "name": "employee_id",
+                "type": "int",
+                "precision": 10
+            },
+            {
+                "name": "department_id",
+                "type": "int",
+                "precision": 10
+            },
+            {
+                "name": "name",
+                "type": "char"
+            },
+            {
+                "name": "age",
+                "type": "int",
+                "precision": 10
+            },
+            {
+                "name": "gender",
+                "type": "char"
+            },
+            {
+                "name": "salary",
+                "type": "int",
+                "precision": 10
+            },
+            {
+                "name": "hire_date",
+                "type": "date"
+            },
+            {
+                "name": "fileName",
+                "type": "char"
+            }
+        ],
+        "typeProperties": {
+            "schema": "dbo",
+            "table": "emp_new_bad"
+        }
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}

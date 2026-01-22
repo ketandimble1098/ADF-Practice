@@ -1,0 +1,41 @@
+{
+    "name": "pass_parameters_to_Databricks",
+    "properties": {
+        "activities": [
+            {
+                "name": "Notebook1",
+                "type": "DatabricksNotebook",
+                "dependsOn": [],
+                "policy": {
+                    "timeout": "0.12:00:00",
+                    "retry": 0,
+                    "retryIntervalInSeconds": 30,
+                    "secureOutput": false,
+                    "secureInput": false
+                },
+                "userProperties": [],
+                "typeProperties": {
+                    "notebookPath": "/Users/praneshj2905@gmail.com/pass_parameters_from_adf",
+                    "baseParameters": {
+                        "country": {
+                            "value": "@pipeline().parameters.contry",
+                            "type": "Expression"
+                        }
+                    }
+                },
+                "linkedServiceName": {
+                    "referenceName": "AzureDatabricks1",
+                    "type": "LinkedServiceReference"
+                }
+            }
+        ],
+        "parameters": {
+            "contry": {
+                "type": "string"
+            }
+        },
+        "annotations": [],
+        "lastPublishTime": "2026-01-14T05:03:45Z"
+    },
+    "type": "Microsoft.DataFactory/factories/pipelines"
+}

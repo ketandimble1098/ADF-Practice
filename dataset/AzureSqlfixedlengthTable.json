@@ -1,0 +1,31 @@
+{
+    "name": "AzureSqlfixedlengthTable",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "AzureSqlDatabase1",
+            "type": "LinkedServiceReference"
+        },
+        "annotations": [],
+        "type": "AzureSqlTable",
+        "schema": [
+            {
+                "name": "ID",
+                "type": "int",
+                "precision": 10
+            },
+            {
+                "name": "Name",
+                "type": "char"
+            },
+            {
+                "name": "City",
+                "type": "char"
+            }
+        ],
+        "typeProperties": {
+            "schema": "dbo",
+            "table": "fixedlenght"
+        }
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}

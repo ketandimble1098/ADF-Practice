@@ -1,0 +1,38 @@
+{
+    "name": "departmentjson",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "raw_data",
+            "type": "LinkedServiceReference"
+        },
+        "folder": {
+            "name": "Emp_Analytics"
+        },
+        "annotations": [],
+        "type": "Json",
+        "typeProperties": {
+            "location": {
+                "type": "AzureBlobFSLocation",
+                "fileSystem": "raw-container"
+            }
+        },
+        "schema": {
+            "type": "object",
+            "properties": {
+                "DEPARTMENT_ID": {
+                    "type": "integer"
+                },
+                "DEPARTMENT_NAME": {
+                    "type": "string"
+                },
+                "MANAGER_ID": {
+                    "type": "integer"
+                },
+                "LOCATION_ID": {
+                    "type": "integer"
+                }
+            }
+        }
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}

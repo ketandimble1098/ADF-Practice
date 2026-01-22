@@ -1,0 +1,27 @@
+{
+    "name": "Binary1",
+    "properties": {
+        "linkedServiceName": {
+            "referenceName": "raw_data",
+            "type": "LinkedServiceReference"
+        },
+        "parameters": {
+            "delfile": {
+                "type": "string"
+            }
+        },
+        "annotations": [],
+        "type": "Binary",
+        "typeProperties": {
+            "location": {
+                "type": "AzureBlobFSLocation",
+                "fileName": {
+                    "value": "@dataset().delfile",
+                    "type": "Expression"
+                },
+                "fileSystem": "incremental"
+            }
+        }
+    },
+    "type": "Microsoft.DataFactory/factories/datasets"
+}
